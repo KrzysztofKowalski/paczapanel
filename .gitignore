@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local settings
+.claude/
+
+# Vendor / extracted binaries (copyrighted, not distributed)
+firmware_extract/
+gcc_extract/
+
+# OpenRGB is a submodule reference
+OpenRGB/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Install artifacts
+*.deb
+*.buildinfo
+*.changes
+
+# Build artifacts
+build/
+build-vendored/
+
+# Third-party (kelvie/gbmonctl reference clone)
+gbmonctl/
+
+# Compiled test binaries
+tools/rtk_control_test
+tools/rtk_ctrl_full

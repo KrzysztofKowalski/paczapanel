@@ -1,0 +1,5 @@
+# Allow passwordless execution of Pacza Control Center CLI
+# Install with: sudo cp install/pacza-sudoers /etc/sudoers.d/pacza
+# Then: sudo chmod 440 /etc/sudoers.d/pacza
+
+ALL ALL = (root) NOPASSWD: /usr/local/bin/paczapanel

@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Pacza Control Center
+GenericName=Monitor & RGB Controller
+GenericName[pl]=Kontroler monitora i RGB
+Comment=Control Gigabyte Aorus FO32U2P monitor OSD, RGB LED, and case lighting
+Comment[pl]=Sterowanie monitorem Gigabyte Aorus FO32U2P, LED RGB i oświetleniem obudowy
+Type=Application
+Categories=Qt;System;Settings;HardwareSettings;
+Keywords=monitor;rgb;led;ddc;brightness;contrast;gigabyte;aorus;aura;display;pacza;
+Exec=/usr/local/bin/paczapanel --gui
+Icon=preferences-desktop-display-color
+Terminal=false
+StartupNotify=true
+StartupWMClass=paczapanel

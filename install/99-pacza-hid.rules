@@ -1,0 +1,15 @@
+# Pacza Control Center — HID device access rules
+# Grants the plugdev group read/write access to the HID devices
+# used by the monitor / RGB control paths.
+#
+# Install with: sudo cp install/99-pacza-hid.rules /etc/udev/rules.d/
+# Then:         sudo udevadm control --reload-rules && sudo udevadm trigger
+
+# Realtek HID Device (0bda:1100) — FO32U2P monitor I2C bridge (brightness, crosshair, ...)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="1100", GROUP="plugdev", MODE="0660"
+
+# ITE Tech. Inc. ITE Device(8595) (048d:8295) — monitor RGB LED controller
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="8295", GROUP="plugdev", MODE="0660"
+
+# ASUS AURA LED Controller (0b05:19af) — case RGB
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0b05", ATTRS{idProduct}=="19af", GROUP="plugdev", MODE="0660"
